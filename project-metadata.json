@@ -1,0 +1,255 @@
+{
+  "idea": {
+    "id": "test-project-platform-mecazas3",
+    "title": "Test Project Platform",
+    "description": "Test Project Platform is a comprehensive solution that test project. Built with modern technology stack and designed for scalability, security, and user experience.",
+    "category": "other",
+    "complexity": "simple",
+    "targetAudience": [
+      "general users",
+      "businesses",
+      "organizations"
+    ],
+    "technologies": [
+      {
+        "name": "Node.js",
+        "version": "20.x",
+        "category": "backend",
+        "reason": "Modern JavaScript runtime"
+      },
+      {
+        "name": "TypeScript",
+        "version": "5.x",
+        "category": "backend",
+        "reason": "Type safety and enhanced developer experience"
+      },
+      {
+        "name": "React",
+        "version": "18.x",
+        "category": "frontend",
+        "reason": "Modern UI framework"
+      },
+      {
+        "name": "Express.js",
+        "version": "4.x",
+        "category": "backend",
+        "reason": "Web framework"
+      },
+      {
+        "name": "PostgreSQL",
+        "version": "16",
+        "category": "database",
+        "reason": "Robust relational database"
+      }
+    ],
+    "features": [
+      {
+        "name": "User Authentication",
+        "description": "Secure user registration and login system",
+        "priority": "high",
+        "estimatedHours": 32,
+        "dependencies": []
+      },
+      {
+        "name": "API Documentation",
+        "description": "Comprehensive API documentation",
+        "priority": "medium",
+        "estimatedHours": 16,
+        "dependencies": []
+      },
+      {
+        "name": "Error Handling",
+        "description": "Robust error handling and logging",
+        "priority": "high",
+        "estimatedHours": 24,
+        "dependencies": []
+      }
+    ],
+    "businessValue": {
+      "problemSolved": "Solves complex business challenges through innovative technology solutions",
+      "targetMarket": "General users and businesses",
+      "revenueModel": [
+        "subscription",
+        "freemium",
+        "enterprise-license"
+      ],
+      "competitiveAdvantage": "Custom-built solution tailored to specific user requirements with modern technology stack",
+      "scalabilityFactor": 8
+    },
+    "estimatedTimeToMarket": 23,
+    "innovationScore": 8
+  },
+  "metadata": {
+    "generatedAt": "2025-08-15T04:03:20.151Z",
+    "generatorVersion": "1.0.0",
+    "modelUsed": "Claude-3.5-Sonnet",
+    "generationTime": 122,
+    "validationResults": [
+      {
+        "type": "security",
+        "passed": true,
+        "message": "Security score: 80/100",
+        "severity": "info"
+      },
+      {
+        "type": "best-practices",
+        "passed": true,
+        "message": "Test coverage: 0%",
+        "severity": "info"
+      }
+    ]
+  },
+  "securityAudit": {
+    "vulnerabilities": [
+      {
+        "id": "VULN_C6DC2128",
+        "severity": "warning",
+        "description": "Use of Math.random() for potentially security-sensitive operations",
+        "file": "shared/utils/index.ts",
+        "line": 26,
+        "recommendation": "Use crypto.randomBytes() for cryptographically secure random numbers"
+      },
+      {
+        "id": "VULN_5638072F",
+        "severity": "info",
+        "description": "Debug output detected",
+        "file": "setup.js",
+        "line": 24,
+        "recommendation": "Remove debug statements in production code"
+      },
+      {
+        "id": "VULN_6875F68A",
+        "severity": "info",
+        "description": "Debug output detected",
+        "file": "setup.js",
+        "line": 28,
+        "recommendation": "Remove debug statements in production code"
+      },
+      {
+        "id": "VULN_31EAF477",
+        "severity": "info",
+        "description": "Debug output detected",
+        "file": "setup.js",
+        "line": 32,
+        "recommendation": "Remove debug statements in production code"
+      },
+      {
+        "id": "VULN_DC826BD7",
+        "severity": "info",
+        "description": "Debug output detected",
+        "file": "setup.js",
+        "line": 36,
+        "recommendation": "Remove debug statements in production code"
+      },
+      {
+        "id": "VULN_F46DC5FE",
+        "severity": "info",
+        "description": "Debug output detected",
+        "file": "setup.js",
+        "line": 87,
+        "recommendation": "Remove debug statements in production code"
+      },
+      {
+        "id": "VULN_69B0AEE7",
+        "severity": "info",
+        "description": "Debug output detected",
+        "file": "setup.js",
+        "line": 88,
+        "recommendation": "Remove debug statements in production code"
+      },
+      {
+        "id": "VULN_C5A597EE",
+        "severity": "info",
+        "description": "Debug output detected",
+        "file": "setup.js",
+        "line": 120,
+        "recommendation": "Remove debug statements in production code"
+      },
+      {
+        "id": "VULN_BEF6B3EF",
+        "severity": "info",
+        "description": "Debug output detected",
+        "file": "setup.js",
+        "line": 122,
+        "recommendation": "Remove debug statements in production code"
+      },
+      {
+        "id": "VULN_B81E4B63",
+        "severity": "info",
+        "description": "Debug output detected",
+        "file": "setup.js",
+        "line": 123,
+        "recommendation": "Remove debug statements in production code"
+      },
+      {
+        "id": "VULN_C9D9D198",
+        "severity": "info",
+        "description": "Debug output detected",
+        "file": "setup.js",
+        "line": 124,
+        "recommendation": "Remove debug statements in production code"
+      },
+      {
+        "id": "VULN_7ACA9CD4",
+        "severity": "info",
+        "description": "Debug output detected",
+        "file": "setup.js",
+        "line": 125,
+        "recommendation": "Remove debug statements in production code"
+      },
+      {
+        "id": "VULN_BE116E9F",
+        "severity": "info",
+        "description": "Debug output detected",
+        "file": "setup.js",
+        "line": 126,
+        "recommendation": "Remove debug statements in production code"
+      },
+      {
+        "id": "VULN_40128535",
+        "severity": "info",
+        "description": "Debug output detected",
+        "file": "setup.js",
+        "line": 127,
+        "recommendation": "Remove debug statements in production code"
+      },
+      {
+        "id": "VULN_984AAFA6",
+        "severity": "info",
+        "description": "Debug output detected",
+        "file": "setup.js",
+        "line": 128,
+        "recommendation": "Remove debug statements in production code"
+      },
+      {
+        "id": "VULN_03E928FC",
+        "severity": "info",
+        "description": "Debug output detected",
+        "file": "setup.js",
+        "line": 129,
+        "recommendation": "Remove debug statements in production code"
+      }
+    ],
+    "securityScore": 80,
+    "recommendations": [
+      "Implement comprehensive input validation and sanitization",
+      "Use HTTPS for all communications",
+      "Implement proper authentication and authorization",
+      "Use secure session management",
+      "Implement rate limiting and throttling",
+      "Regular security audits and penetration testing",
+      "Keep all dependencies updated to latest secure versions",
+      "Implement proper error handling without information disclosure",
+      "Use Content Security Policy (CSP) headers",
+      "Implement proper logging and monitoring"
+    ],
+    "passed": true
+  },
+  "testCoverage": {
+    "statements": 0,
+    "branches": 0,
+    "functions": 0,
+    "lines": 0,
+    "passed": true
+  }
+}
